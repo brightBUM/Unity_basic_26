@@ -1,0 +1,55 @@
+- scenes
+- gameobject
+- components
+- editor windows 
+- W,E,R,T - tool shortcuts , F- focus 
+
+- 2 rules of collision
+- either of the object should have a RB
+- both the objects should have colliders 
+
+- game engine collisions
+- collision detection
+- collision response
+- collision pushout/overlap
+
+physics collision (OnCollisionEnter2D)
+trigger collision (OnTriggerEnter2D)
+
+- MonoBehaviour
+- Time.deltaTime - diff b/w current and last frame
+use it to make ur logic frame rate independent
+
+- audio source and listener
+
+inputs
+//bool input
+//get key - continuos input - holding 
+//get key up & down - single frame inputs
+
+ //float input 
+ //get axis returns -1 to 1 
+ //returns 0 for no input
+
+
+ball-window collision
+ball-paddle collision
+ball-brick collision
+
+core loop - pong
+win condition  - per player score , first to 3/5/7 wins the game
+lose condition - other player loses the game
+
+canvas 
+1. check - overlay , world space
+2. ui scale mode - scale with screen size
+
+Singleton 
+- basic
+- persistent
+
+Coroutines
+- a special function with Ienumerator return type
+- use it delay/resume code execution
+- never call coroutine inside update 
+

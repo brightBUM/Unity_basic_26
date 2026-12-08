@@ -1,0 +1,9 @@
+- Platformer game 
+- A character controller with animations 
+- mechanics (jump,dash,attack)
+- world (level based platformer , end goal - reach a door)
+- AI enemies (patrol , player detection , attack player)
+- collectibles (coins , keys ,gems)
+- Interactibles (doors,chests,platforms)
+- UI (Main menu , level select , Tutorial UX , 
+  level fail/success)
