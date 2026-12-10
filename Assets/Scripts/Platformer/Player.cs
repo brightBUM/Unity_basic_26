@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -16,6 +17,7 @@ public class Player : MonoBehaviour
     float xInput;
     float gravityScale = 2f;
     bool grounded;
+    bool isAttacking;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,12 +28,18 @@ public class Player : MonoBehaviour
     void Update()
     {
         //detecting inputs
+        //movement
         xInput = Input.GetAxis("Horizontal");
-
+        //jump
         if (Input.GetKeyDown(KeyCode.Space)&& grounded)
         {
             Debug.Log("jump pressed");
             Jump();
+        }
+        //attack
+        if(Input.GetMouseButtonDown(0) && !isAttacking)
+        {
+            StartCoroutine(PerformAttack());
         }
 
         //store the last facing direction
@@ -74,7 +82,15 @@ public class Player : MonoBehaviour
     {
         //updating camera /rendering 
     }
+    IEnumerator PerformAttack()
+    {
+        isAttacking = true;
+        animator.SetTrigger("attack");
+        yield return new WaitForSeconds(0.6f);
+        isAttacking = false;
+        animator.ResetTrigger("attack");
 
+    }
     private void Jump()
     {
         animator.SetBool("jump", true);
