@@ -9,7 +9,7 @@ public class Player : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Rigidbody2D rigidbody;
     [SerializeField] private Transform footTransform;
-    [SerializeField] private float groundCheckRadius = 1.0f;
+    [SerializeField] private Vector2 size;
     [SerializeField] private LayerMask groundLayerMask;
 
     bool prevFlip;
@@ -52,7 +52,7 @@ public class Player : MonoBehaviour
         rigidbody.position +=  new Vector2(xInput, 0) * Time.deltaTime * speed;
 
         //groundCheck
-        var rayCastHit2D = Physics2D.CircleCast(footTransform.position, groundCheckRadius, Vector2.zero, 0, groundLayerMask);
+        var rayCastHit2D = Physics2D.BoxCast(footTransform.position, size, 0,Vector2.zero,0, groundLayerMask);
         if(rayCastHit2D)
         {
             grounded = true;
@@ -84,7 +84,7 @@ public class Player : MonoBehaviour
     private void OnDrawGizmos()
     {
         Gizmos.color = grounded?Color.green:Color.red;
-        Gizmos.DrawSphere(footTransform.position, groundCheckRadius);
+        Gizmos.DrawCube(footTransform.position, size);
     }
 
 }
