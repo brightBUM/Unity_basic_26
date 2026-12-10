@@ -206,8 +206,8 @@ Transform:
   m_GameObject: {fileID: 39864685}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.6163, y: -3.5293, z: 0}
-  m_LocalScale: {x: 4.6358, y: 0.96459997, z: 1}
+  m_LocalPosition: {x: 0.6163, y: -2.3806, z: 0}
+  m_LocalScale: {x: 4.6358, y: 3.2619877, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -258,6 +258,120 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1001 &165087716
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6264373022788273854, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_Name
+      value: Coin Collictible (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+--- !u!1001 &491883827
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6264373022788273854, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_Name
+      value: Coin Collictible (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
 --- !u!1 &1430418063
 GameObject:
   m_ObjectHideFlags: 0
@@ -396,6 +510,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1513589623
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1513589624}
+  m_Layer: 0
+  m_Name: Foot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1513589624
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1513589623}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.063, y: -0.023, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1868899357}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1522914437
 GameObject:
@@ -923,7 +1068,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.7924528, g: 0.42239228, b: 0.42239228, a: 1}
@@ -945,8 +1090,8 @@ Transform:
   m_GameObject: {fileID: 1832172972}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.883699, y: -0.5293, z: 0}
-  m_LocalScale: {x: 4.6358, y: 0.96459997, z: 1}
+  m_LocalPosition: {x: -9.883699, y: 0.3683, z: 0}
+  m_LocalScale: {x: 4.6358, y: 10.163724, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -967,7 +1112,7 @@ GameObject:
   - component: {fileID: 1868899359}
   m_Layer: 0
   m_Name: PLayer
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1044,7 +1189,8 @@ Transform:
   m_LocalPosition: {x: -5.75, y: -3.91, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1513589624}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &1868899358
@@ -1087,8 +1233,8 @@ MonoBehaviour:
   animator: {fileID: 1868899358}
   spriteRenderer: {fileID: 1868899356}
   rigidbody: {fileID: 1868899360}
-  footTransform: {fileID: 1868899357}
-  groundCheckRadius: 0.25
+  footTransform: {fileID: 1513589624}
+  size: {x: 0.99, y: 0.47}
   groundLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -1304,6 +1450,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6112854445273985059
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 448153929042606419, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6264373022788273854, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
+      propertyPath: m_Name
+      value: Coin Collictible
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d46a4e3b66751384e9b6b51010be9f87, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1316,3 +1519,6 @@ SceneRoots:
   - {fileID: 1832172975}
   - {fileID: 1738209539}
   - {fileID: 1952417243}
+  - {fileID: 6112854445273985059}
+  - {fileID: 165087716}
+  - {fileID: 491883827}
