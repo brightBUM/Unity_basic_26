@@ -76,7 +76,12 @@ public class Player : MonoBehaviour
         //fallMultiplier
         rigidbody.gravityScale = rigidbody.linearVelocityY < 0 ? 
                                  fallMultiplier : gravityScale;
+
+
+        //
     }
+
+
 
     private void LateUpdate()
     {

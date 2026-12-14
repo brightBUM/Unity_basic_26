@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7760380005771092865}
   - component: {fileID: 8769653132763705931}
   - component: {fileID: 9028805880125353119}
-  - component: {fileID: 2824097965554966372}
+  - component: {fileID: 4511382013823235097}
   m_Layer: 0
   m_Name: Coin Collictible
   m_TagString: Untagged
@@ -153,7 +153,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.38
---- !u!114 &2824097965554966372
+--- !u!114 &4511382013823235097
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -162,7 +162,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 6264373022788273854}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8922cb8bc3d2144ab54ec973c0a7146, type: 3}
+  m_Script: {fileID: 11500000, guid: 64fc40ca50d49a04d81066adf8a881b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
   audioSourcePrefab: {fileID: 8849843594505628865, guid: 751641dac57e95c438db6cfc8aa7ba79, type: 3}
+  vfxPrefab: {fileID: 0}
