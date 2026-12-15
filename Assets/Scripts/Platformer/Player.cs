@@ -7,16 +7,19 @@ public class Player : MonoBehaviour
     [SerializeField] private float jumpForce;
     [SerializeField] private float fallMultiplier = 3f;
     [SerializeField] private Animator animator;
-    [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Rigidbody2D rigidbody;
     [SerializeField] private Transform footTransform;
-    [SerializeField] private Vector2 size;
+    [SerializeField] private Transform attackTransform;
+    [SerializeField] private Vector2 groundChecksize;
+    [SerializeField] private Vector2 attackChecksize;
     [SerializeField] private LayerMask groundLayerMask;
+    [SerializeField] private LayerMask attackLayerMask;
 
     bool prevFlip;
     float xInput;
     float gravityScale = 2f;
     bool grounded;
+    bool inRange;
     bool isAttacking;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -46,7 +49,8 @@ public class Player : MonoBehaviour
         if (xInput!=0)
         {
             prevFlip = xInput < 0 ? true : false;
-            spriteRenderer.flipX = prevFlip;
+            //spriteRenderer.flipX = prevFlip;
+            transform.localScale = prevFlip ? new Vector3(-1, 1, 1): Vector3.one;
         }
        
         animator.SetBool("move", xInput != 0);
@@ -60,7 +64,7 @@ public class Player : MonoBehaviour
         rigidbody.position +=  new Vector2(xInput, 0) * Time.deltaTime * speed;
 
         //groundCheck
-        var rayCastHit2D = Physics2D.BoxCast(footTransform.position, size, 0,Vector2.zero,0, groundLayerMask);
+        var rayCastHit2D = Physics2D.BoxCast(footTransform.position, groundChecksize, 0,Vector2.zero,0, groundLayerMask);
         if(rayCastHit2D)
         {
             grounded = true;
@@ -78,7 +82,21 @@ public class Player : MonoBehaviour
                                  fallMultiplier : gravityScale;
 
 
-        //
+        //enemy Hit detection
+        var enemiesrayCastHit2D = Physics2D.BoxCastAll(attackTransform.position, attackChecksize, 0, Vector2.zero, 0, attackLayerMask);
+        Debug.Log("inRange Count : " + enemiesrayCastHit2D.Length);
+        foreach (var item in enemiesrayCastHit2D)
+        {
+            if(item)
+            {
+                //hit
+            }
+            else
+            {
+                //miss
+            }
+        }
+        inRange = enemiesrayCastHit2D.Length > 0;
     }
 
 
@@ -105,7 +123,10 @@ public class Player : MonoBehaviour
     private void OnDrawGizmos()
     {
         Gizmos.color = grounded?Color.green:Color.red;
-        Gizmos.DrawCube(footTransform.position, size);
+        Gizmos.DrawCube(footTransform.position, groundChecksize);
+
+        Gizmos.color = inRange?Color.green:Color.red;
+        Gizmos.DrawCube(attackTransform.position, attackChecksize);
     }
 
 }
