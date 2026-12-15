@@ -61,14 +61,14 @@ public class Player : MonoBehaviour
     private void FixedUpdate()
     {
         //doing rb calculations
-        rigidbody.position +=  new Vector2(xInput, 0) * Time.deltaTime * speed;
+        rigidbody.position += new Vector2(xInput, 0) * Time.deltaTime * speed;
 
         //groundCheck
-        var rayCastHit2D = Physics2D.BoxCast(footTransform.position, groundChecksize, 0,Vector2.zero,0, groundLayerMask);
-        if(rayCastHit2D)
+        var rayCastHit2D = Physics2D.BoxCast(footTransform.position, groundChecksize, 0, Vector2.zero, 0, groundLayerMask);
+        if (rayCastHit2D)
         {
             grounded = true;
-            
+
             Debug.Log("collided with : " + rayCastHit2D.collider.name);
         }
         else
@@ -78,28 +78,32 @@ public class Player : MonoBehaviour
         }
         animator.SetFloat("velY", rigidbody.linearVelocityY);
         //fallMultiplier
-        rigidbody.gravityScale = rigidbody.linearVelocityY < 0 ? 
+        rigidbody.gravityScale = rigidbody.linearVelocityY < 0 ?
                                  fallMultiplier : gravityScale;
 
 
         //enemy Hit detection
+    }
+
+    private void DoDamage()
+    {
         var enemiesrayCastHit2D = Physics2D.BoxCastAll(attackTransform.position, attackChecksize, 0, Vector2.zero, 0, attackLayerMask);
         Debug.Log("inRange Count : " + enemiesrayCastHit2D.Length);
         foreach (var item in enemiesrayCastHit2D)
         {
-            if(item)
+            if (item)
             {
                 //hit
+                item.collider.GetComponent<IDamageable>().TakeDamage(10);
             }
             else
             {
                 //miss
+                Debug.LogError("no collider in enemiesraycast");
             }
         }
         inRange = enemiesrayCastHit2D.Length > 0;
     }
-
-
 
     private void LateUpdate()
     {
@@ -109,6 +113,7 @@ public class Player : MonoBehaviour
     {
         isAttacking = true;
         animator.SetTrigger("attack");
+        DoDamage();
         yield return new WaitForSeconds(0.6f);
         isAttacking = false;
         animator.ResetTrigger("attack");
